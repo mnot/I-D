@@ -46,11 +46,13 @@ This specification defines the Problem-Details HTTP header field, which carries 
 
 # Introduction
 
-Problem details {{PROBLEM}} give HTTP APIs a common way to describe an error, but only in a message's content, as JSON {{JSON}} or XML. That is not always available. A response to a HEAD request has no content; a response whose content is a representation of the resource cannot also carry problem details; and an intermediary that generates or annotates an error might not be able to alter the content it forwards.
+Problem details {{PROBLEM}} provide a way for HTTP responses to carry more specific information about a HTTP response status code in content. However, that is not always available: a response to a HEAD request has no content, and a response whose content is a representation of the resource cannot also carry problem details.
 
 This specification defines the "Problem-Details" response header field ({{field}}) to carry problem details as a Structured Field {{STRUCTURED-FIELDS}}.
 
 Structured Fields cannot represent the entire JSON data model, so not every problem details object can be carried in the field. {{profile}} defines a profile of problem details -- *header-compatible problem types* -- to enable problem types to opt into being carried as HTTP header fields. Problem types that do not opt in to that profile can still be conveyed using the field, but the header field will only carry the members defined in {{PROBLEM}}.
+
+Note that, as with problem details conveyed in content, the semantics of a particular problem type carried in the Problem-Details header field are tied to the status code of the message. As such, this mechanism is intended to carry additional, machine-readable information about the message's status code. Applications that need to convey warning or error information independent of the status code should define a separate header field or use some other mechanism.
 
 ## Notational Conventions
 
