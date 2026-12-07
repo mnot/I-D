@@ -46,7 +46,7 @@ This specification defines the Problem-Details HTTP header field, which carries 
 
 # Introduction
 
-Problem details {{PROBLEM}} provide a way for HTTP responses to carry more specific information about a HTTP response status code in content. However, that is not always available: a response to a HEAD request has no content, and a response whose content is a representation of the resource cannot also carry problem details.
+Problem details {{PROBLEM}} provide a way for HTTP responses to carry more specific information about a HTTP response status code in content. However, that is not always possible: for example, a response to a HEAD request has no content, and a response whose content is a representation of the resource cannot also carry problem details.
 
 This specification defines the "Problem-Details" response header field ({{field}}) to carry problem details as a Structured Field {{STRUCTURED-FIELDS}}.
 
