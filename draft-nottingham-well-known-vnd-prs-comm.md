@@ -87,11 +87,11 @@ Vendors, individuals and communities can register a *name* under one of these we
 /.well-known/{vnd|prs|comm}/{name}
 ~~~
 
-| URI Suffix | Use       | Registration Policy                | Example                   |
-|------------|-----------|------------------------------------|---------------------------|
-| vnd        | Vendor    | Expert Review                      | /.well-known/vnd/example  |
-| prs        | Personal  | Expert Review                      | /.well-known/prs/example  |
-| comm       | Community | Specification Required (Community) | /.well-known/comm/example |
+| URI Suffix | Use       | Registration Policy                |
+|------------|-----------|------------------------------------|
+| vnd        | Vendor    | Expert Review                      |
+| prs        | Personal  | Expert Review                      |
+| comm       | Community | Specification Required (Community) |
 
 
 ## Vendor Uses: "vnd" {#vnd}
@@ -167,11 +167,14 @@ IANA is also asked to register the following entries in that registry:
 
 IANA is asked to create the following registries in the Well-Known URIs registry group:
 
-| Registry                       | Registration Procedure             | Reference |
-|--------------------------------|------------------------------------|-----------|
-| Vendor Well-Known URI Names    | Expert Review                      | {{vnd}}   |
-| Personal Well-Known URI Names  | Expert Review                      | {{prs}}   |
-| Community Well-Known URI Names | Specification Required (Community) | {{comm}}  |
+Vendor Well-Known URI Names:
+: Registration procedure: Expert Review. Reference: {{vnd}}.
+
+Personal Well-Known URI Names:
+: Registration procedure: Expert Review. Reference: {{prs}}.
+
+Community Well-Known URI Names:
+: Registration procedure: Specification Required (Community). Reference: {{comm}}.
 
 The designated experts for the Well-Known URIs registry also serve as experts for these registries.
 
