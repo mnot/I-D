@@ -18,6 +18,22 @@ View [saved issues](issues.html), or the latest GitHub [issues](https://github.c
 
 ## Preview for branch [claude](claude)
 
+## Preview for branch [claude/wk-intro-example](claude/wk-intro-example)
+
+| Draft |     |     |     |
+| ----- | --- | --- | --- |
+| [webbotauth usecases](claude/wk-intro-example/draft-nottingham-webbotauth-use-cases.html "Use Cases for Authentication of Web Bots (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-webbotauth-use-cases.txt "Use Cases for Authentication of Web Bots (Text)") | same as main |
+| [Problem-Details Header](claude/wk-intro-example/draft-nottingham-problem-header.html "The Problem-Details HTTP Header Field (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-problem-header.txt "The Problem-Details HTTP Header Field (Text)") | same as main |
+| [Well-Known vnd, prs and comm](claude/wk-intro-example/draft-nottingham-well-known-vnd-prs-comm.html "Vendor, Personal and Community Well-Known URIs (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-well-known-vnd-prs-comm.txt "Vendor, Personal and Community Well-Known URIs (Text)") | [diff with main](https://author-tools.ietf.org/api/iddiff?url_1=https://mnot.github.io/I-D/draft-nottingham-well-known-vnd-prs-comm.txt&url_2=https://mnot.github.io/I-D/claude/wk-intro-example/draft-nottingham-well-known-vnd-prs-comm.txt) |
+| [Feed Menus](claude/wk-intro-example/draft-nottingham-feed-menu.html "Feed Menus (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-feed-menu.txt "Feed Menus (Text)") | same as main |
+| [402 (Payment Required)](claude/wk-intro-example/draft-nottingham-httpbis-402.html "The 402 (Payment Required) HTTP Status Code (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-httpbis-402.txt "The 402 (Payment Required) HTTP Status Code (Text)") | same as main |
+| [Binary Structured HTTP Field Values](claude/wk-intro-example/draft-nottingham-binary-structured-headers.html "Binary Structured HTTP Field Values (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-binary-structured-headers.txt "Binary Structured HTTP Field Values (Text)") | same as main |
+| [HTTP Availability Hints](claude/wk-intro-example/draft-nottingham-http-availability-hints.html "HTTP Availability Hints (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-http-availability-hints.txt "HTTP Availability Hints (Text)") | same as main |
+| [An HTTP Cache Invalidation API](claude/wk-intro-example/draft-nottingham-http-invalidation.html "An HTTP Cache Invalidation API (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-http-invalidation.txt "An HTTP Cache Invalidation API (Text)") | same as main |
+| [Archive-Embargo](claude/wk-intro-example/draft-nottingham-archive-embargo.html "Embargoing Archive Publication using robots.txt (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-archive-embargo.txt "Embargoing Archive Publication using robots.txt (Text)") | same as main |
+| [Home Documents for HTTP APIs](claude/wk-intro-example/draft-nottingham-json-home.html "Home Documents for HTTP APIs (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-json-home.txt "Home Documents for HTTP APIs (Text)") | same as main |
+| [Blocking by IP Address](claude/wk-intro-example/draft-nottingham-blocking-best-practices.html "Best Practices for Blocking Clients by IP Address (HTML)") | [plain text](claude/wk-intro-example/draft-nottingham-blocking-best-practices.txt "Best Practices for Blocking Clients by IP Address (Text)") | same as main |
+
 ## Preview for branch [claude/wk-table-rendering](claude/wk-table-rendering)
 
 | Draft |     |     |     |
