@@ -56,6 +56,8 @@ As well-known URI adoption has grown, it has become more difficult to manage and
 
 Media types address a similar problem with registration trees, where the requirements depend upon who is registering and for what purpose {{MEDIA-TYPES}}. This document applies that idea to well-known URIs. First, it limits the top level -- names directly under "/.well-known/" -- to standards ({{standards}}). Then, it defines well-known URIs under which vendors, individuals and communities can register names, each with its own registration policy ({{other-uses}}).
 
+For example, under the policy in {{WELL-KNOWN}}, a person can set up a Web page on a $5 domain name, have an AI agent write a specification, and request a generic name like "agent.json". If it is registered, one person's use consumes that name, and others are likely to be confused by it. Under this document, a request like that does not qualify for the top level. Instead, that person -- say, Bob Smith -- can register "bsmith" under "prs", and use a well-known URI like "/.well-known/prs/bsmith/agent.json".
+
 
 ## Notational Conventions
 
