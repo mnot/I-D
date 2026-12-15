@@ -1,9 +1,10 @@
-# Editor's drafts for draft-nottingham-problem-header-01 branch of [mnot/I-D](https://github.com/mnot/I-D/tree/draft-nottingham-problem-header-01)
+# Editor's drafts for claude/well-known-uri-registries-d45a83 branch of [mnot/I-D](https://github.com/mnot/I-D/tree/claude/well-known-uri-registries-d45a83)
 
 | Draft |     |     |     |
 | ----- | --- | --- | --- |
 | [webbotauth usecases](./draft-nottingham-webbotauth-use-cases.html "Use Cases for Authentication of Web Bots (HTML)") | [plain text](./draft-nottingham-webbotauth-use-cases.txt "Use Cases for Authentication of Web Bots (Text)") | same as main |
 | [Problem-Details Header](./draft-nottingham-problem-header.html "The Problem-Details HTTP Header Field (HTML)") | [plain text](./draft-nottingham-problem-header.txt "The Problem-Details HTTP Header Field (Text)") | same as main |
+| [Well-Known vnd, prs and comm](./draft-nottingham-well-known-vnd-prs-comm.html "Vendor, Personal and Community Well-Known URIs (HTML)") | [plain text](./draft-nottingham-well-known-vnd-prs-comm.txt "Vendor, Personal and Community Well-Known URIs (Text)") | same as main |
 | [Feed Menus](./draft-nottingham-feed-menu.html "Feed Menus (HTML)") | [plain text](./draft-nottingham-feed-menu.txt "Feed Menus (Text)") | same as main |
 | [402 (Payment Required)](./draft-nottingham-httpbis-402.html "The 402 (Payment Required) HTTP Status Code (HTML)") | [plain text](./draft-nottingham-httpbis-402.txt "The 402 (Payment Required) HTTP Status Code (Text)") | same as main |
 | [Binary Structured HTTP Field Values](./draft-nottingham-binary-structured-headers.html "Binary Structured HTTP Field Values (HTML)") | [plain text](./draft-nottingham-binary-structured-headers.txt "Binary Structured HTTP Field Values (Text)") | same as main |
