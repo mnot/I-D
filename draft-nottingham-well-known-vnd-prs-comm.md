@@ -50,13 +50,15 @@ This document updates RFC 8615 to limit new registrations directly under "/.well
 
 # Introduction
 
-{{WELL-KNOWN}} reserves the "/.well-known/" path prefix and establishes a registry for the names directly below it. All of those names share one namespace and the Specification Required registration policy.
+{{WELL-KNOWN}} reserves the "/.well-known/" path prefix for some URI schemes, and establishes a registry for the names directly below it, managed with the Specification Required registration policy.
 
-As well-known URI adoption has grown, it has become more difficult to manage and use this namespace. Nothing in a name shows whether a standard defines it or a single product uses it. A name taken for a narrow use is also unavailable to everyone else.
+As well-known URI adoption has grown, it has become more difficult to manage and use this namespace. There are a growing number of registrations that request common or general terms, effectively consuming them for standards usage. Managing this load consumes Expert resources, and requires judgement calls to be made about each request.
 
-Media types address a similar problem with registration trees, where the requirements depend upon who is registering and for what purpose {{MEDIA-TYPES}}. This document applies that idea to well-known URIs. First, it limits the top level -- names directly under "/.well-known/" -- to standards ({{standards}}). Then, it defines well-known URIs under which vendors, individuals and communities can register names, each with its own registration policy ({{other-uses}}).
+Media types address a similar problem by clearly documenting registration trees, where the requirements depend upon who is registering and for what purpose {{MEDIA-TYPES}}. This document applies that idea to well-known URIs.
 
-For example, under the policy in {{WELL-KNOWN}}, a person can set up a Web page on a $5 domain name, have an AI agent write a specification, and request a generic name like "agent.json". If it is registered, one person's use consumes that name, and others are likely to be confused by it. Under this document, a request like that does not qualify for the top level. Instead, that person -- say, Bob Smith -- can register "bsmith" under "prs", and use a well-known URI like "/.well-known/prs/bsmith/agent.json".
+First, it limits the top level -- names directly under "/.well-known/" -- to standards ({{standards}}). Then, it defines well-known URIs under which vendors, individuals and communities can register names, each with its own registration policy ({{other-uses}}).
+
+For example, under the policy in {{WELL-KNOWN}}, a person can set up a Web page on an inexpensive domain name, have an AI agent write a specification, and request a generic name like "agent.json". If it is registered, one person's use consumes that name, and others are likely to be confused by it. Under this document, a request like that does not qualify for the top level. Instead, that person -- say, Bob Smith -- can register "bsmith" under "prs", and use a well-known URI like "/.well-known/prs/bsmith/agent.json".
 
 
 ## Notational Conventions
@@ -106,7 +108,7 @@ Registration Policy:
 
 ## Personal Uses: "prs" {#prs}
 
-"prs" is for individuals. Names under it are subject to {{common}}.
+"prs" is for individual humans. Names under it are subject to {{common}}.
 
 Registration Policy:
 : Expert Review ({{Section 2.3.5 of IANA-POLICY}}), following {{review}}.
@@ -145,7 +147,9 @@ A name needs to be evocative of its registrant; for example, their own name, a h
 
 Short names and common words are more desirable. The shorter or more common a name is, the stronger its connection to the registrant needs to be. For example, "ibm" is appropriate for IBM, but "bob" is not appropriate for Bob Smith.
 
-The experts can refuse a name that is offensive, misleading, or easily confused with another registered name (for example, one that differs only by a file extension) or with a widely recognised entity.
+The experts can refuse a name that, in their judgement, does not conform to these guidelines.
+
+The experts can refuse a name that is, in their judgement, offensive, misleading, or easily confused with another registered name (for example, one that differs only by a file extension) or with a widely recognised entity.
 
 Approval of a name is not an evaluation of what the registrant does under it, nor a determination of trademark or other rights.
 
